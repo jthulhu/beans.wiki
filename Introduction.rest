@@ -1,0 +1,5 @@
+=========
+beans introduction
+=========
+
+Here will be soon explained how all of this works
